@@ -17,6 +17,6 @@ resources
 
 ![](https://dev.azure.com/farez/192de6e9-27ec-4984-9081-aae7653e831f/_apis/git/repositories/cfc12300-b3dd-43c8-b133-20a0f9d61c7c/Items?path=%2F.attachments%2Fimage-4dadafbd-8310-43b8-9d3f-4c1e5321213b.png&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster)
 
-![](https://dev.azure.com/farez/192de6e9-27ec-4984-9081-aae7653e831f/_apis/git/repositories/cfc12300-b3dd-43c8-b133-20a0f9d61c7c/Items?path=%2F.attachments%2Fimage-4dadafbd-8310-43b8-9d3f-4c1e5321213b.png&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster)
+![](https://dev.azure.com/farez/192de6e9-27ec-4984-9081-aae7653e831f/_apis/git/repositories/cfc12300-b3dd-43c8-b133-20a0f9d61c7c/Items?path=%2F.attachments%2Fimage-b589d34c-123d-41e1-bae2-23f2c88cbada.png&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster)
 
 That's all folks !
