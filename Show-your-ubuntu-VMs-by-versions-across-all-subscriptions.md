@@ -1,4 +1,5 @@
 1. Nabigate to Azure Resource Graph Explorer
+
 ![](https://dev.azure.com/farez/192de6e9-27ec-4984-9081-aae7653e831f/_apis/git/repositories/cfc12300-b3dd-43c8-b133-20a0f9d61c7c/Items?path=%2F.attachments%2Fimage-ce8d4f42-dca2-487f-b665-fa4723128f4c.png&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster)
 2. In subscriptions drop box select All subscriptions :
 ![](https://dev.azure.com/farez/192de6e9-27ec-4984-9081-aae7653e831f/_apis/git/repositories/cfc12300-b3dd-43c8-b133-20a0f9d61c7c/Items?path=%2F.attachments%2Fimage-ecb08e27-fbc1-4ba9-8c36-2340c43d7b3b.png&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster)
