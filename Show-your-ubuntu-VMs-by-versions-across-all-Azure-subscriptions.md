@@ -19,4 +19,14 @@ resources
 
 ![](https://dev.azure.com/farez/192de6e9-27ec-4984-9081-aae7653e831f/_apis/git/repositories/cfc12300-b3dd-43c8-b133-20a0f9d61c7c/Items?path=%2F.attachments%2Fimage-b589d34c-123d-41e1-bae2-23f2c88cbada.png&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster)
 
+
+
+// Find the subscriptions containing Ubuntu Server 16.04 (non-Pro) 
+// virtual machines by subscription
+// Click the "Run query" command above to execute the query and see results, together with how many 16.04 machines are in each subscription.
+resources
+| where tolower(properties['storageProfile']['imageReference']['publisher']) == "canonical" and (properties['storageProfile']['imageReference']['sku'] == "16.04-LTS" or properties['storageProfile']['imageReference']['sku'] == "16_04-lts-gen2")
+| summarize count() by subscriptionId
+| order by count_
+
 That's all folks !
